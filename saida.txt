@@ -1,0 +1,67 @@
+=== CASA INTELIGENTE ===
+1. Início -> Consumo total: 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+2. pressionar(0) - ligar sala -> Consumo total: 110 W
+Painel: consumo total = 120 W
+3. pressionar(1) - ligar cozinha -> Consumo total: 120 W
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Painel: consumo total = 1200 W
+ALERTA: consumo acima de 1000 W!
+4. pressionar(2) - cena Boa noite -> Consumo total: 1200 W
+Temperatura do ar: 22 °C
+Painel: consumo total = 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+5. desfazer() -> Consumo total: 120 W
+Temperatura do ar: 24 °C
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Painel: consumo total = 1200 W
+ALERTA: consumo acima de 1000 W!
+6. refazer() -> Consumo total: 1200 W
+Temperatura do ar: 22 °C
+7. pressionar(3) - ajustar ar -> Consumo total: 1200 W
+Temperatura do ar: 18 °C
+8. desfazer() -> Consumo total: 1200 W
+Temperatura do ar: 22 °C
+Painel: consumo total = 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+9. desfazer() - desfazer cena -> Consumo total: 120 W
+Painel: consumo total = 110 W
+10a. desfazer() - desligar cozinha -> Consumo total: 110 W
+Painel: consumo total = 100 W
+Painel: consumo total = 0 W
+10b. desfazer() - desligar sala -> Consumo total: 0 W
+Aviso: não há nada para desfazer.
+11. desfazer() extra -> Consumo total: 0 W
+
+=== LOG DE EVENTOS ===
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da cozinha: desligado
+Lâmpada da sala: desligado
+TV da sala: desligado
